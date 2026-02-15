@@ -2,7 +2,7 @@
 
 A Python implementation of the Commutative Supersingular Isogeny Diffie-Hellman (CSIDH) key exchange protocol, featuring key generation, isogeny computation, and graph visualization for educational purposes.
 
-[!WARNING]
+**WARNING**
 This implementation is for educational and research purposes only. It is not intended for production use. 
 
 ## Overview
@@ -33,6 +33,14 @@ The program will:
 4. Compute and display the corresponding public key
 5. Optionally generate a visualization of the CSIDH graph for small primes 
 
+## Example 
+
+Interactive session with `p = 659`:
+![Interactive session p=659](images/example_659.png)
+
+![CSIDH Graph p=659](images/graph_659.png)
+
+
 ## Project Structure 
 
 * main.py: Entry point for key generation and the interactive walk
@@ -47,3 +55,4 @@ This project is licensed under the MIT License. Feel free to use it for learning
 
 ## References
 [CH17]: C. Costello and H. Hisil "A simple and compact algorithm for SIDH with arbitrary degree isogenies" (2017)
+
